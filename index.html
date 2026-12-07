@@ -1,159 +1,167 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mozza Flow — Политика конфиденциальности</title>
-<style>
-  body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; line-height: 1.6; color: #1a1a1a; }
-  h1 { font-size: 24px; margin-bottom: 8px; }
-  h2 { font-size: 18px; margin-top: 24px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
-  .updated { color: #666; font-size: 14px; margin-bottom: 24px; }
-  a { color: #2563eb; }
-  .lang-switch { margin-bottom: 20px; }
-  .lang-switch a { margin-right: 12px; text-decoration: none; color: #2563eb; font-weight: 600; }
-  .section { display: none; }
-  .section.active { display: block; }
-  ul { padding-left: 20px; }
-  .contact { margin-top: 32px; padding-top: 16px; border-top: 1px solid #eee; font-size: 14px; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mozza Flow — Политика конфиденциальности / Privacy Policy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+        h1 { color: #222; text-align: center; }
+        h2 { color: #444; margin-top: 30px; }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .lang-switch button {
+            padding: 8px 20px;
+            margin: 0 5px;
+            border: 2px solid #444;
+            background: #fff;
+            color: #444;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .lang-switch button.active {
+            background: #444;
+            color: #fff;
+        }
+        .section { display: none; }
+        .section.active { display: block; }
+        a { color: #1a73e8; }
+        ul { padding-left: 20px; }
+    </style>
 </head>
 <body>
 
 <div class="lang-switch">
-  <a href="#" onclick="showLang('ru')">Русский</a>
-  <a href="#" onclick="showLang('en')">English</a>
-  <a href="#" onclick="showLang('be')">Беларуская</a>
-  <a href="#" onclick="showLang('uk')">Українська</a>
-  <a href="#" onclick="showLang('kk')">Қазақша</a>
-  <a href="#" onclick="showLang('ro')">Română</a>
-  <a href="#" onclick="showLang('az')">Azərbaycanca</a>
-  <a href="#" onclick="showLang('hy')">Հայերեն</a>
-  <a href="#" onclick="showLang('ky')">Кыргызча</a>
-  <a href="#" onclick="showLang('tj')">Тоҷикӣ</a>
-  <a href="#" onclick="showLang('tk')">Türkmençe</a>
-  <a href="#" onclick="showLang('uz')">Oʻzbekcha</a>
-  <a href="#" onclick="showLang('ka')">ქართული</a>
+    <button id="btn-ru" class="active" onclick="switchLang('ru')">Русский</button>
+    <button id="btn-en" onclick="switchLang('en')">English</button>
 </div>
 
-<h1 id="h1-ru">Mozza Flow — Политика конфиденциальности</h1>
-<h1 id="h1-en" class="section">Mozza Flow — Privacy Policy</h1>
+<!-- РУССКИЙ -->
+<div id="ru" class="section active">
+    <h1>Mozza Flow — Политика конфиденциальности</h1>
+    <p><strong>Последнее обновление:</strong> 7 декабря 2026 г.</p>
+    <p>Игра «Mozza Flow» (далее — «Игра») разработана <strong>Мысливчик Харитон</strong> (далее — «Разработчик»). Настоящая Политика конфиденциальности описывает, какая информация собирается при использовании Игры, как она используется и какие у вас есть возможности.</p>
 
-<div class="updated" id="updated-ru">Последнее обновление: 7 декабря 2026 г.</div>
-<div class="updated section" id="updated-en">Last updated: December 7, 2026</div>
+    <h2>1. Какие данные мы собираем</h2>
+    <p>Игра не требует регистрации или создания учётной записи. Мы не собираем ваше имя, адрес электронной почты, номер телефона или другие личные данные напрямую.</p>
+    <p>Однако Игра использует сторонние сервисы, которые могут автоматически собирать следующие данные:</p>
+    <ul>
+        <li><strong>Приблизительное местоположение</strong> — общая географическая область на основе вашего IP-адреса.</li>
+        <li><strong>Данные об использовании</strong> — информация о том, как вы взаимодействуете с Игрой: просмотренные экраны, посещённые разделы, продолжительность сеансов.</li>
+        <li><strong>Идентификаторы устройства</strong> — такие как IMEI, MAC-адрес, идентификатор Widevine, рекламный идентификатор и другие идентификаторы приложения.</li>
+        <li><strong>Данные о производительности</strong> — время работы от батареи, время загрузки и отклика, частота кадров и данные технической диагностики.</li>
+        <li><strong>Данные о сбоях</strong> — журналы сбоев, трассировки стека, количество сбоев и другая информация, связанная с ошибками.</li>
+    </ul>
 
-<div class="section active" id="content-ru">
-<p><strong>Mozza Flow</strong> (далее — «Игра») разработан <strong>MozzarellaPlay</strong> (далее — «Разработчик»). Настоящая Политика конфиденциальности описывает, какая информация собирается при использовании Игры, как она используется и какие у вас есть возможности.</p>
+    <h2>2. Сторонние сервисы</h2>
+    <p>Игра использует следующие сторонние сервисы:</p>
+    <ul>
+        <li><strong>Яндекс AppMetrica</strong> — для аналитики и понимания того, как пользователи взаимодействуют с Игрой. <a href="https://appmetrica.yandex.ru/about/privacy-policy" target="_blank">Политика конфиденциальности</a></li>
+        <li><strong>Яндекс Реклама (Yandex Mobile Ads SDK)</strong> — для показа рекламных объявлений. <a href="https://yandex.ru/legal/partner_ch/" target="_blank">Политика конфиденциальности</a></li>
+    </ul>
+    <p>Эти сервисы могут собирать данные самостоятельно в соответствии со своими политиками конфиденциальности. Рекомендуем ознакомиться с ними.</p>
 
-<h2>1. Какие данные мы собираем</h2>
-<p>Игра не требует регистрации или создания учётной записи. Мы не собираем ваше имя, адрес электронной почты, номер телефона или другие личные данные напрямую.</p>
-<p>Однако Игра использует сторонние сервисы, которые могут автоматически собирать следующие данные:</p>
-<ul>
-  <li><strong>Приблизительное местоположение</strong> — общая географическая область на основе вашего IP-адреса.</li>
-  <li><strong>Данные об использовании</strong> — информация о том, как вы взаимодействуете с Игрой: просмотренные экраны, посещённые разделы, продолжительность сеансов.</li>
-  <li><strong>Идентификаторы устройства</strong> — такие как рекламный идентификатор и другие идентификаторы приложения.</li>
-  <li><strong>Данные о производительности</strong> — время работы от батареи, время загрузки, частота кадров и данные технической диагностики.</li>
-  <li><strong>Данные о сбоях</strong> — журналы сбоев, трассировки стека, количество сбоев.</li>
-</ul>
+    <h2>3. Как мы используем данные</h2>
+    <p>Данные, собранные через сторонние сервисы, используются для:</p>
+    <ul>
+        <li>Анализа использования Игры и улучшения пользовательского опыта.</li>
+        <li>Выявления и устранения ошибок, сбоев и проблем с производительностью.</li>
+        <li>Показа рекламных объявлений.</li>
+    </ul>
 
-<h2>2. Сторонние сервисы</h2>
-<p>Игра использует следующие сторонние сервисы:</p>
-<ul>
-  <li><strong>Yandex AppMetrica</strong> — для аналитики. <a href="https://legal.yandex.com/appmetrica_sdk_agreement/" target="_blank" rel="noopener">Политика конфиденциальности Яндекс AppMetrica</a></li>
-  <li><strong>Yandex Ads (Yandex Mobile Ads SDK)</strong> — для показа рекламы. <a href="https://yandex.ru/legal/partner_ch/" target="_blank" rel="noopener">Политика конфиденциальности Яндекс Рекламы</a></li>
-</ul>
-<p>Эти сервисы могут собирать данные самостоятельно в соответствии со своими политиками конфиденциальности.</p>
+    <h2>4. Хранение данных</h2>
+    <p>Весь пользовательский контент (результаты прохождения, настройки и т.д.) хранится локально на вашем устройстве и не передаётся ни на какой сервер. Разработчик не имеет доступа к этим данным.</p>
+    <p>Данные, собранные сторонними сервисами (Яндекс AppMetrica, Яндекс Реклама), хранятся на серверах этих сервисов в соответствии с их собственными политиками конфиденциальности.</p>
 
-<h2>3. Как мы используем данные</h2>
-<p>Данные, собранные через сторонние сервисы, используются для:</p>
-<ul>
-  <li>анализа использования Игры и улучшения пользовательского опыта;</li>
-  <li>выявления и устранения ошибок, сбоев и проблем с производительностью;</li>
-  <li>показа рекламных объявлений.</li>
-</ul>
+    <h2>5. Передача данных третьим лицам</h2>
+    <p>Разработчик не продаёт, не обменивает и не передаёт ваши персональные данные третьим лицам. Данные могут передаваться только сторонним сервисам, указанным в разделе 2, для целей, описанных в настоящей политике.</p>
 
-<h2>4. Хранение данных</h2>
-<p>Весь пользовательский контент (результаты прохождения, настройки) хранится локально на вашем устройстве и не передаётся ни на какой сервер. Разработчик не имеет доступа к этим данным.</p>
+    <h2>6. Конфиденциальность детей</h2>
+    <p>Игра не предназначена для детей младше 13 лет. Мы сознательно не собираем персональные данные детей. Если вы считаете, что ребёнок предоставил нам свои данные, свяжитесь с нами, чтобы мы могли принять соответствующие меры.</p>
 
-<h2>5. Передача данных третьим лицам</h2>
-<p>Разработчик не продаёт, не обменивает и не передаёт ваши персональные данные третьим лицам. Данные могут передаваться только сторонним сервисам, указанным в разделе 2, для целей, описанных в настоящей политике.</p>
+    <h2>7. Ваши права</h2>
+    <p>Поскольку Игра не собирает персональные данные напрямую, учётной записи или профиля для удаления не существует. Все локальные данные можно удалить, удалив Игру или очистив данные приложения в настройках устройства.</p>
+    <p>Для управления данными, собранными сторонними сервисами, вы можете сбросить рекламный идентификатор или отказаться от персонализированной рекламы в настройках вашего устройства.</p>
 
-<h2>6. Конфиденциальность детей</h2>
-<p>Игра не предназначена для детей младше 13 лет. Мы сознательно не собираем персональные данные детей.</p>
+    <h2>8. Изменения в политике</h2>
+    <p>Мы можем обновлять настоящую Политику конфиденциальности время от времени. Все изменения будут опубликованы на этой странице с обновлённой датой. Продолжение использования Игры после внесения изменений означает принятие обновлённой политики.</p>
 
-<h2>7. Ваши права</h2>
-<p>Поскольку Игра не собирает персональные данные напрямую, учётной записи или профиля для удаления не существует. Все локальные данные можно удалить, удалив Игру или очистив данные приложения в настройках устройства.</p>
-
-<h2>8. Изменения в политике</h2>
-<p>Мы можем обновлять настоящую Политику конфиденциальности время от времени. Все изменения будут опубликованы на этой странице с обновлённой датой.</p>
-
-<div class="contact">
-<h2>9. Свяжитесь с нами</h2>
-<p>Если у вас есть вопросы по данной Политике конфиденциальности, напишите нам: <strong>mozzarellaplay@yandex.by</strong></p>
-</div>
+    <h2>9. Свяжитесь с нами</h2>
+    <p>Если у вас есть вопросы по данной Политике конфиденциальности, свяжитесь с нами: <strong><a href="mailto:mozzarellaplay@yandex.by">mozzarellaplay@yandex.by</a></strong></p>
 </div>
 
-<div class="section" id="content-en">
-<p><strong>Mozza Flow</strong> (the “App”) is developed by <strong>MozzarellaPlay</strong> (the “Developer”). This Privacy Policy explains what information is collected when you use the App, how it is used, and what choices you have.</p>
+<!-- ENGLISH -->
+<div id="en" class="section">
+    <h1>Mozza Flow — Privacy Policy</h1>
+    <p><strong>Last updated:</strong> December 7, 2026</p>
+    <p>The game "Mozza Flow" (the "Game") is developed by <strong>Kharyton Mysliuchyk</strong> (the "Developer"). This Privacy Policy explains what information is collected when you use the Game, how it is used, and what choices you have.</p>
 
-<h2>1. Information We Collect</h2>
-<p>The App does not require registration or account creation. We do not collect your name, email address, phone number, or other personal information directly.</p>
-<p>However, the App uses third-party services that may automatically collect the following data:</p>
-<ul>
-  <li><strong>Approximate location</strong> — general geographic area based on your IP address.</li>
-  <li><strong>Usage data</strong> — information about how you interact with the App.</li>
-  <li><strong>Device identifiers</strong> — such as advertising identifier and other app identifiers.</li>
-  <li><strong>Performance data</strong> — battery usage, load times, frame rates, technical diagnostics.</li>
-  <li><strong>Crash data</strong> — crash logs, stack traces, crash counts.</li>
-</ul>
+    <h2>1. Information We Collect</h2>
+    <p>The Game does not require registration or account creation. We do not collect your name, email address, phone number, or other personal information directly.</p>
+    <p>However, the Game uses third-party services that may automatically collect the following data:</p>
+    <ul>
+        <li><strong>Approximate location</strong> — general geographic area based on your IP address.</li>
+        <li><strong>Usage data</strong> — information about how you interact with the Game: screens viewed, sections visited, session duration.</li>
+        <li><strong>Device identifiers</strong> — such as IMEI, MAC address, Widevine identifier, advertising identifier, and other app identifiers.</li>
+        <li><strong>Performance data</strong> — battery usage, load and response times, frame rates, and technical diagnostics.</li>
+        <li><strong>Crash data</strong> — crash logs, stack traces, crash counts, and other error-related information.</li>
+    </ul>
 
-<h2>2. Third-Party Services</h2>
-<ul>
-  <li><strong>Yandex AppMetrica</strong> — for analytics. <a href="https://legal.yandex.com/appmetrica_sdk_agreement/" target="_blank" rel="noopener">Yandex AppMetrica Privacy Policy</a></li>
-  <li><strong>Yandex Ads (Yandex Mobile Ads SDK)</strong> — for displaying ads. <a href="https://yandex.ru/legal/partner_ch/" target="_blank" rel="noopener">Yandex Ads Privacy Policy</a></li>
-</ul>
+    <h2>2. Third-Party Services</h2>
+    <p>The Game uses the following third-party services:</p>
+    <ul>
+        <li><strong>Yandex AppMetrica</strong> — for analytics. <a href="https://appmetrica.yandex.ru/about/privacy-policy" target="_blank">Privacy Policy</a></li>
+        <li><strong>Yandex Ads (Yandex Mobile Ads SDK)</strong> — for displaying ads. <a href="https://yandex.ru/legal/partner_ch/" target="_blank">Privacy Policy</a></li>
+    </ul>
+    <p>These services may collect data independently in accordance with their own privacy policies. We recommend reviewing them.</p>
 
-<h2>3. How We Use Information</h2>
-<p>To analyze App usage, improve UX, fix bugs/crashes, and display ads.</p>
+    <h2>3. How We Use Information</h2>
+    <p>Data collected through third-party services is used to:</p>
+    <ul>
+        <li>Analyze Game usage and improve user experience.</li>
+        <li>Identify and fix bugs, crashes, and performance issues.</li>
+        <li>Display advertisements.</li>
+    </ul>
 
-<h2>4. Data Storage</h2>
-<p>All user-created content (level progress, settings) is stored locally on your device and is not transmitted to any server.</p>
+    <h2>4. Data Storage</h2>
+    <p>All user-created content (level progress, settings, etc.) is stored locally on your device and is not transmitted to any server. The Developer has no access to this data.</p>
+    <p>Data collected by third-party services (Yandex AppMetrica, Yandex Ads) is stored on those services' servers in accordance with their own privacy policies.</p>
 
-<h2>5. Data Sharing</h2>
-<p>We do not sell or transfer your personal data to third parties, except the services listed in Section 2.</p>
+    <h2>5. Data Sharing</h2>
+    <p>The Developer does not sell, trade, or transfer your personal data to third parties. Data may only be shared with the third-party services listed in Section 2 for the purposes described in this policy.</p>
 
-<h2>6. Children's Privacy</h2>
-<p>The App is not intended for children under 13.</p>
+    <h2>6. Children's Privacy</h2>
+    <p>The Game is not intended for children under 13. We do not knowingly collect personal data from children. If you believe a child has provided us with their data, please contact us so we can take appropriate action.</p>
 
-<h2>7. Your Rights</h2>
-<p>You can delete all local data by uninstalling the App or clearing app data in device settings.</p>
+    <h2>7. Your Rights</h2>
+    <p>Since the Game does not collect personal data directly, there is no account or profile to delete. All local data can be removed by uninstalling the Game or clearing app data in your device settings.</p>
+    <p>To manage data collected by third-party services, you can reset your advertising identifier or opt out of personalized ads in your device settings.</p>
 
-<h2>8. Changes to This Policy</h2>
-<p>We may update this policy from time to time; changes will be posted here with an updated date.</p>
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. Continued use of the Game after changes constitutes acceptance of the updated policy.</p>
 
-<div class="contact">
-<h2>9. Contact Us</h2>
-<p>Questions: <strong>mozzarellaplay@yandex.by</strong></p>
-</div>
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at: <strong><a href="mailto:mozzarellaplay@yandex.by">mozzarellaplay@yandex.by</a></strong></p>
 </div>
 
 <script>
-function showLang(lang) {
-  document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
-  const h1 = document.getElementById('h1-' + lang);
-  const updated = document.getElementById('updated-' + lang);
-  const content = document.getElementById('content-' + lang);
-  if (h1) { h1.style.display = 'block'; h1.classList.add('active'); }
-  if (updated) { updated.style.display = 'block'; updated.classList.add('active'); }
-  if (content) content.classList.add('active');
-  // hide other h1/updated
-  ['ru','en'].forEach(l => {
-    const hh = document.getElementById('h1-' + l);
-    const uu = document.getElementById('updated-' + l);
-    if (hh && l !== lang) { hh.style.display = 'none'; hh.classList.remove('active'); }
-    if (uu && l !== lang) { uu.style.display = 'none'; uu.classList.remove('active'); }
-  });
-}
+    function switchLang(lang) {
+        document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+        document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+        document.getElementById(lang).classList.add('active');
+        document.getElementById('btn-' + lang).classList.add('active');
+    }
 </script>
 
 </body>
